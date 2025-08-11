@@ -3,11 +3,11 @@ const authServices = require('../services/authServices');
 
 exports.login = function(req, res) {
   const { username, password } = req.body;
-    console.log('🔐 Login request received:', username);
+    console.log('Login request received:', username);
 
   try {
     const result = authServices.login(username, password);
-    console.log('✅ Login result:', result);
+    console.log('Login result:', result);
 
     res.status(200).json({
       message: 'Login successful',
